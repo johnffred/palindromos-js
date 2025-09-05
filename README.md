@@ -4,10 +4,6 @@ Aplicación web desarrollada en **HTML, CSS y JavaScript** que permite comprobar
 
 ---
 
-## 🚀 Demo
-👉 [Probar la aplicación aquí](https://johnffred.github.io/palindromos-js/)
-
----
 
 ## 📸 Captura de pantalla
 <img width="1435" height="754" alt="image" src="https://github.com/user-attachments/assets/e45d0d12-f875-4159-9a6b-fdcb0cb96eaf" />
